@@ -1,141 +1,91 @@
 {
-  "generado": "2026-12-07T07:09:22+00:00",
-  "desde": "2026-12-03",
+  "generado": "2026-12-10T07:07:48+00:00",
+  "desde": "2026-12-06",
   "fuentes": {
     "perfiles": {
-      "paginas": 1,
+      "paginas": 4,
       "estado": "OK"
     },
     "agregadas": {
-      "paginas": 4,
+      "paginas": 2,
       "estado": "OK"
     }
   },
   "licitaciones": [
     {
-      "expediente": "2026CSER0001",
-      "titulo": "Concesión de servicios para la gestión integral de las instalaciones deportivas municipales de Tolosa",
-      "resumen": "Id licitación: 2026CSER0001; Órgano de Contratación: Ayuntamiento de Tolosa-Pleno Municipal; Importe: 24000EUR; Estado: PUB",
-      "organo": "Ayuntamiento de Tolosa-Pleno Municipal",
+      "expediente": "CNMY27/DGD/02",
+      "titulo": "Contrato de servicio para la elaboración del Plan Director de Instalaciones Deportivas de la Comunitat Valenciana 2027-2031",
+      "resumen": "Id licitación: CNMY27/DGD/02; Órgano de Contratación: Vicepresidencia Segunda y Conselleria de Presidencia; Importe: 120000 EUR; Estado: PUB",
+      "organo": "Vicepresidencia Segunda y Conselleria de Presidencia",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Servicios",
       "tipo_codigo": "2",
-      "presupuesto_sin_iva": "24000",
-      "valor_estimado": "36160412.19",
+      "presupuesto_sin_iva": "120000",
+      "valor_estimado": "120000",
       "cpv": [
-        "92610000"
+        "71240000",
+        "71241000",
+        "71400000"
       ],
-      "lugar": "no indicado",
-      "procedimiento_codigo": "2",
-      "fecha_limite": "2026-12-07 12:00:00",
-      "actualizado": "2026-12-03T11:11:50.666+01:00",
-      "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751876/es_doc/index.html",
+      "lugar": "Comunitat Valenciana",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2026-12-23 14:00:00",
+      "actualizado": "2026-12-07T08:51:33.540+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Eyjq%2Fa1fqzkwYTJJ03sHog%3D%3D",
       "detectado_por": [
-        "CPV 92610000",
         "palabra «deport»"
       ]
     },
     {
-      "expediente": "CONTR 2026 0000357350",
-      "titulo": "organización del campeonato autonómico de f.p. andalucíaskills 2027",
-      "resumen": "Id licitación: CONTR 2026 0000357350; Órgano de contratación: Consejería de Desarrollo Educativo y Formación Profesional. Secretaría General Técnica (En Transición); Importe: 748.247,78 €;",
-      "organo": "Consejería de Desarrollo Educativo y Formación Profesional. Secretaría General Técnica (En Transición)",
+      "expediente": "2026/043802",
+      "titulo": "23-ICLM-2026 servicios de realización de un programa para la promoción del ocio, cultura y deporte en las zonas rurales de Castilla-La Mancha",
+      "resumen": "Id licitación: 2026/043802; Órgano de Contratación: Presidencia del Patronato de la Fundación Impulsa Castilla-La Mancha; Importe: 578512.4 EUR; Estado: PUB",
+      "organo": "Presidencia del Patronato de la Fundación Impulsa Castilla-La Mancha",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Servicios",
       "tipo_codigo": "2",
-      "presupuesto_sin_iva": "748247.78",
-      "valor_estimado": "748247.78",
+      "presupuesto_sin_iva": "578512.4",
+      "valor_estimado": "578512.4",
       "cpv": [
-        "22462000",
-        "39294100",
-        "63000000",
-        "63510000",
-        "79952000"
+        "92000000"
       ],
-      "lugar": "no indicado",
+      "lugar": "Castilla-LaMancha",
       "procedimiento_codigo": "1",
-      "fecha_limite": "2026-12-15 09:00:00",
-      "actualizado": "2026-12-03T15:42:03.865+01:00",
-      "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039963",
+      "fecha_limite": "2027-01-04 14:00:00",
+      "actualizado": "2026-12-07T09:00:00.000+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qJgfymBT0nc7%2B9FIQYNjeQ%3D%3D",
       "detectado_por": [
-        "CPV 79952000",
-        "palabra «campeonato»"
+        "palabra «deport»"
       ]
     },
     {
-      "expediente": "CONSER-0341/2026",
-      "titulo": "L'objecte de la present contractació és la prestació dels serveis educatius durant el període lectiu del curs 2025/2026 per a dur a terme activitats extraescolars, concretament activitats extraescolars esportives per alumnat de primària i secundària (Lot 1) i activitats extraescolars de competències digitals per alumnat de primària (Lot 2). \n\nLes activitats es desenvoluparan principalment en els equipaments dels centres educatius implicats i/o en els diferents espais municipals, segonsproposta que presentarà l’empresa adjudicatària, i s’aprovi en el sí de la Comissió Operativa del Pla Educatiu d’Entorn (PEE), sempre que es consideri el lloc més adequat pel correcte desenvolupament dels tallers.",
-      "resumen": "Id licitación: CONSER-0341/2026; Órgano de Contratación: Ajuntament de Reus; Importe: 37600.00 EUR; Estado: EN PLAZO",
-      "organo": "Ajuntament de Reus",
+      "expediente": "3165/2025",
+      "titulo": "Concesión de servicio del Centro Deportivo Urbano tipo II Francisco Carvajal de Albolote y las tres pistas de pádel exteriores colindantes.",
+      "resumen": "Id licitación: 3165/2025; Órgano de Contratación: Pleno del Ayuntamiento de Albolote; Importe: 413323.15 EUR; Estado: PUB",
+      "organo": "Pleno del Ayuntamiento de Albolote",
       "estado_codigo": "PUB",
       "estado": "En plazo",
-      "tipo": "Servicios",
-      "tipo_codigo": "2",
-      "presupuesto_sin_iva": "37600",
-      "valor_estimado": "37600",
+      "tipo": "Concesión de servicios",
+      "tipo_codigo": "22",
+      "presupuesto_sin_iva": "413323.15",
+      "valor_estimado": "3855659.75",
       "cpv": [
-        "80000000"
-      ],
-      "lugar": "no indicado",
-      "procedimiento_codigo": "999",
-      "fecha_limite": "2026-12-18 23:59:00",
-      "actualizado": "2026-12-03T16:02:44.274+01:00",
-      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/a575abca-4ef0-48b7-94e1-12d63273c85a/300958885",
-      "detectado_por": [
-        "palabra «esport»"
-      ]
-    },
-    {
-      "expediente": "X2026000474",
-      "titulo": "Servei d'assistència tècnica i assessorament en matèria d'esports a l'Ajuntament de Gurb per tal de dinamitzar les activitats esportives del municipi.",
-      "resumen": "Id licitación: X2026000474; Órgano de Contratación: Ajuntament de Gurb; Importe: 10628.49 EUR; Estado: EN PLAZO",
-      "organo": "Ajuntament de Gurb",
-      "estado_codigo": "PUB",
-      "estado": "En plazo",
-      "tipo": "Servicios",
-      "tipo_codigo": "2",
-      "presupuesto_sin_iva": "10628.49",
-      "valor_estimado": "42513.96",
-      "cpv": [
-        "92000000",
+        "45212290",
         "92600000",
-        "92620000"
+        "92610000"
       ],
-      "lugar": "no indicado",
-      "procedimiento_codigo": "9",
-      "fecha_limite": "2026-12-18 23:59:59",
-      "actualizado": "2026-12-03T16:02:37.632+01:00",
-      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/623ea1d1-fa91-4199-9dbf-d5359b010f06/300958098",
+      "lugar": "Granada",
+      "procedimiento_codigo": "2",
+      "fecha_limite": "2027-01-07 14:00:00",
+      "actualizado": "2026-12-06T17:50:42.613+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Pi49Gq3fgmI7%2B9FIQYNjeQ%3D%3D",
       "detectado_por": [
         "CPV 92600000",
-        "CPV 92620000",
-        "palabra «esport»"
-      ]
-    },
-    {
-      "expediente": "032_26000392",
-      "titulo": "Dirección ejecutiva de la triatlón de Barcelona correspondiente a las ediciones 2027, 2028, 2029 y 2030",
-      "resumen": "Id licitación: 032_26000392; Órgano de Contratación: Institut Barcelona Esports; Importe: 2496440.00 EUR; Estado: EN PLAZO",
-      "organo": "Institut Barcelona Esports",
-      "estado_codigo": "PUB",
-      "estado": "En plazo",
-      "tipo": "Administrativo especial",
-      "tipo_codigo": "7",
-      "presupuesto_sin_iva": "2496440",
-      "valor_estimado": "3120550.02",
-      "cpv": [
-        "92620000"
-      ],
-      "lugar": "no indicado",
-      "procedimiento_codigo": "1",
-      "fecha_limite": "2027-01-08 23:59:59",
-      "actualizado": "2026-12-03T14:02:26.977+01:00",
-      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/7da8f4eb-d11b-4c7a-82ae-1e7df4ebe0fb/300958970",
-      "detectado_por": [
-        "CPV 92620000",
-        "palabra «triatl»"
+        "CPV 92610000",
+        "palabra «deport»",
+        "palabra «padel»"
       ]
     }
   ]
