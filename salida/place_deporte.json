@@ -1,9 +1,9 @@
 {
-  "generado": "2026-12-11T01:25:09+00:00",
-  "desde": "2026-12-07",
+  "generado": "2026-12-14T07:11:03+00:00",
+  "desde": "2026-12-10",
   "fuentes": {
     "perfiles": {
-      "paginas": 15,
+      "paginas": 14,
       "estado": "OK"
     },
     "agregadas": {
@@ -13,54 +13,35 @@
   },
   "licitaciones": [
     {
-      "expediente": "AYAL-2026000191",
-      "titulo": "Contratación de servicios para el Programa Municipal de Senderismo 2027.",
-      "resumen": "Id licitación: AYAL-2026000191; Órgano de Contratación: Presidencia del Patronato Municipal de Deportes del Ayuntamiento de Almería; Importe: 49572.36 EUR; Estado: PUB",
-      "organo": "Presidencia del Patronato Municipal de Deportes del Ayuntamiento de Almería",
+      "expediente": "11322/2026",
+      "titulo": "Contrato de servicios para redacción proyecto construcción pabellón deportivo y entorno del polideportivo municipal - FONDOS FEDER",
+      "resumen": "Id licitación: 11322/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento Sant Joan D Alacant; Importe: 181652.2 EUR; Estado: PUB",
+      "organo": "Junta de Gobierno del Ayuntamiento Sant Joan D Alacant",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Servicios",
       "tipo_codigo": "2",
-      "presupuesto_sin_iva": "49572.36",
-      "valor_estimado": "49572.36",
+      "presupuesto_sin_iva": "181652.2",
+      "valor_estimado": "199817.41",
       "cpv": [
-        "60130000",
-        "92600000"
+        "71000000",
+        "71242000",
+        "71247000",
+        "71315300",
+        "71317200",
+        "71332000",
+        "71340000",
+        "71351000",
+        "71351800",
+        "71351810",
+        "71356100"
       ],
-      "lugar": "Almería",
+      "lugar": "Alicante/Alacant",
       "procedimiento_codigo": "9",
-      "fecha_limite": "2026-12-14 23:59:00",
-      "actualizado": "2026-12-10T08:10:01.903+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QFgiJlAg0bC9Hd5zqvq9cg%3D%3D",
+      "fecha_limite": "2026-12-14 15:00:00",
+      "actualizado": "2026-12-11T11:43:10.239+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a0zBdfQzTmX%2B3JAijKO%2Bkg%3D%3D",
       "detectado_por": [
-        "CPV 92600000",
-        "palabra «senderis»"
-      ]
-    },
-    {
-      "expediente": "3995/2026",
-      "titulo": "Servicio de desarrollo de programa de actividades deportivas en el gimnasio municipal de Firgas.",
-      "resumen": "Id licitación: 3995/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de la Villa de Firgas; Importe: 94003.96 EUR; Estado: PUB",
-      "organo": "Alcaldía del Ayuntamiento de la Villa de Firgas",
-      "estado_codigo": "PUB",
-      "estado": "En plazo",
-      "tipo": "Servicios",
-      "tipo_codigo": "2",
-      "presupuesto_sin_iva": "94003.96",
-      "valor_estimado": "201290.26",
-      "cpv": [
-        "92000000",
-        "92600000",
-        "92620000"
-      ],
-      "lugar": "Gran Canaria",
-      "procedimiento_codigo": "1",
-      "fecha_limite": "2026-12-15 01:00:00",
-      "actualizado": "2026-12-09T10:01:24.700+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lSxHz3%2FX%2BgPN3k3tjedSGw%3D%3D",
-      "detectado_por": [
-        "CPV 92600000",
-        "CPV 92620000",
         "palabra «deport»"
       ]
     },
@@ -91,31 +72,27 @@
       ]
     },
     {
-      "expediente": "925/2026",
-      "titulo": "Servicios de protocolo, acomodación, información, visitas guiadas y asistencia al público y a los organizadores, artistas, compañías y productoras en los eventos, exposiciones y actividades en cuya organización intervenga la Sociedad Regional de Educación, Cultura y Deporte, S.L",
-      "resumen": "Id licitación: 925/2026; Órgano de Contratación: Consejo de Administración de la Sociedad Regional de Educación, Cultura y Deporte S.L.; Importe: 359400 EUR; Estado: PUB",
-      "organo": "Consejo de Administración de la Sociedad Regional de Educación, Cultura y Deporte S.L.",
+      "expediente": "55/2026",
+      "titulo": "Servicio para la producción técnica de los actos culturales, deportivos o festivos que se programen por el Ayuntamiento de Albalat dels Sorells.",
+      "resumen": "Id licitación: 55/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Albalat dels Sorells; Importe: 48960 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de Albalat dels Sorells",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Servicios",
       "tipo_codigo": "2",
-      "presupuesto_sin_iva": "359400",
-      "valor_estimado": "2156400",
+      "presupuesto_sin_iva": "48960",
+      "valor_estimado": "48960",
       "cpv": [
-        "79952100",
-        "79953000",
-        "79956000",
-        "92000000"
+        "51313000",
+        "51314000",
+        "71318100"
       ],
-      "lugar": "Cantabria",
+      "lugar": "Valencia/València",
       "procedimiento_codigo": "1",
-      "fecha_limite": "2026-12-18 13:00:00",
-      "actualizado": "2026-12-09T10:16:10.524+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=t89EFxUbrEu2gkLQ8TeYKA%3D%3D",
+      "fecha_limite": "2026-12-18 20:00:00",
+      "actualizado": "2026-12-11T14:49:34.412+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Di5spP4ecNl%2BF6L2uCfUWg%3D%3D",
       "detectado_por": [
-        "CPV 79952100",
-        "CPV 79953000",
-        "CPV 79956000",
         "palabra «deport»"
       ]
     },
@@ -137,7 +114,7 @@
       "lugar": "Guadalajara",
       "procedimiento_codigo": "1",
       "fecha_limite": "2026-12-18 23:59:00",
-      "actualizado": "2026-12-10T14:57:22.550+01:00",
+      "actualizado": "2026-12-11T08:44:21.764+01:00",
       "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6XcEGvApM8dQFSeKCRun4Q%3D%3D",
       "detectado_por": [
         "palabra «marcha»"
@@ -169,102 +146,6 @@
       ]
     },
     {
-      "expediente": "2026066801",
-      "titulo": "Servicio de organización y ejecución del programa del segundo trail \"Entre Castelos Rías Baixas\"",
-      "resumen": "Id licitación: 2026066801; Órgano de Contratación: Presidencia de la Diputación Provincial de Pontevedra; Importe: 48437.98 EUR; Estado: PUB",
-      "organo": "Presidencia de la Diputación Provincial de Pontevedra",
-      "estado_codigo": "PUB",
-      "estado": "En plazo",
-      "tipo": "Servicios",
-      "tipo_codigo": "2",
-      "presupuesto_sin_iva": "48437.98",
-      "valor_estimado": "193751.92",
-      "cpv": [
-        "92620000"
-      ],
-      "lugar": "Pontevedra",
-      "procedimiento_codigo": "1",
-      "fecha_limite": "2026-12-22 10:00:00",
-      "actualizado": "2026-12-09T15:16:03.650+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1rr4MQd7UmzIGlsa0Wad%2Bw%3D%3D",
-      "detectado_por": [
-        "CPV 92620000",
-        "palabra «trail»"
-      ]
-    },
-    {
-      "expediente": "37/2026",
-      "titulo": "La prestación del servicio de un software de gestión de reservas, inscripciones en eventos y actividades y alquileres de instalaciones deportivas. La plataforma permitirá a los ciudadanos consultar, reservar y abonar (a través de internet o de un dispositivo móvil) cualquiera de las instalaciones deportivas o eventos deportivos que el municipio ofrezca",
-      "resumen": "Id licitación: 37/2026; Órgano de Contratación: Alcalde de Ayuntamiento de Puente Genil; Importe: 5691.6 EUR; Estado: PUB",
-      "organo": "Alcalde de Ayuntamiento de Puente Genil",
-      "estado_codigo": "PUB",
-      "estado": "En plazo",
-      "tipo": "Servicios",
-      "tipo_codigo": "2",
-      "presupuesto_sin_iva": "5691.6",
-      "valor_estimado": "5691.6",
-      "cpv": [
-        "48000000",
-        "72416000"
-      ],
-      "lugar": "Córdoba",
-      "procedimiento_codigo": "9",
-      "fecha_limite": "2026-12-22 23:59:00",
-      "actualizado": "2026-12-09T08:51:10.422+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=M4C32ivaLFv10HRJw8TEnQ%3D%3D",
-      "detectado_por": [
-        "palabra «deport»"
-      ]
-    },
-    {
-      "expediente": "CNMY27/DGD/02",
-      "titulo": "Contrato de servicio para la elaboración del Plan Director de Instalaciones Deportivas de la Comunitat Valenciana 2027-2031",
-      "resumen": "Id licitación: CNMY27/DGD/02; Órgano de Contratación: Vicepresidencia Segunda y Conselleria de Presidencia; Importe: 120000 EUR; Estado: PUB",
-      "organo": "Vicepresidencia Segunda y Conselleria de Presidencia",
-      "estado_codigo": "PUB",
-      "estado": "En plazo",
-      "tipo": "Servicios",
-      "tipo_codigo": "2",
-      "presupuesto_sin_iva": "120000",
-      "valor_estimado": "120000",
-      "cpv": [
-        "71240000",
-        "71241000",
-        "71400000"
-      ],
-      "lugar": "Comunitat Valenciana",
-      "procedimiento_codigo": "9",
-      "fecha_limite": "2026-12-23 14:00:00",
-      "actualizado": "2026-12-07T08:51:33.540+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Eyjq%2Fa1fqzkwYTJJ03sHog%3D%3D",
-      "detectado_por": [
-        "palabra «deport»"
-      ]
-    },
-    {
-      "expediente": "2252/2026",
-      "titulo": "Servicio de gimnasia integral para personas mayores",
-      "resumen": "Id licitación: 2252/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Moixent; Importe: 17654.4 EUR; Estado: PUB",
-      "organo": "Alcaldía del Ayuntamiento de Moixent",
-      "estado_codigo": "PUB",
-      "estado": "En plazo",
-      "tipo": "Servicios",
-      "tipo_codigo": "2",
-      "presupuesto_sin_iva": "17654.4",
-      "valor_estimado": "35308.8",
-      "cpv": [
-        "92620000"
-      ],
-      "lugar": "Valencia/València",
-      "procedimiento_codigo": "14",
-      "fecha_limite": "2026-12-23 23:59:00",
-      "actualizado": "2026-12-09T16:36:05.438+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6HzwPGhgIlDLIx6q1oPaMg%3D%3D",
-      "detectado_por": [
-        "CPV 92620000"
-      ]
-    },
-    {
       "expediente": "17457/2026",
       "titulo": "Servicio de socorrismo acuático para el Centro Insular de Deportes Náuticos.",
       "resumen": "Id licitación: 17457/2026; Órgano de Contratación: Consejería del Área de Hacienda y Contratación del Cabildo Insular de Lanzarote y La Graciosa; Importe: 51984 EUR; Estado: PUB",
@@ -290,49 +171,77 @@
       ]
     },
     {
-      "expediente": "19182/2026",
-      "titulo": "Servicio de actividad saludable para usuarios incluido dentro del plan de actividades deportivas a realizar por el Servicio Insular de Deportes del Excmo. Cabildo Insular de Lanzarote en la Ciudad Deportiva Lanzarote.",
-      "resumen": "Id licitación: 19182/2026; Órgano de Contratación: Consejería del Área de Hacienda y Contratación del Cabildo Insular de Lanzarote y La Graciosa; Importe: 63270 EUR; Estado: PUB",
-      "organo": "Consejería del Área de Hacienda y Contratación del Cabildo Insular de Lanzarote y La Graciosa",
+      "expediente": "44/2026 Olivenza",
+      "titulo": "Concesión demanial para instalación de máquinas expendedoras de bebidas y productos alimenticios en instalaciones deportivas",
+      "resumen": "Id licitación: 44/2026 Olivenza; Órgano de Contratación: Alcaldía del Ayuntamiento de Olivenza; Importe: 0 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de Olivenza",
       "estado_codigo": "PUB",
       "estado": "En plazo",
-      "tipo": "Servicios",
-      "tipo_codigo": "2",
-      "presupuesto_sin_iva": "63270",
-      "valor_estimado": "126540",
+      "tipo": "Patrimonial",
+      "tipo_codigo": "50",
+      "presupuesto_sin_iva": "0",
+      "valor_estimado": "5000",
       "cpv": [
-        "92000000"
+        "42933300"
       ],
-      "lugar": "Lanzarote",
-      "procedimiento_codigo": "9",
-      "fecha_limite": "2026-12-28 10:00:00",
-      "actualizado": "2026-12-09T13:55:09.751+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u1xDivOFKSt4zIRvjBVCSw%3D%3D",
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2026-12-28 14:00:00",
+      "actualizado": "2026-12-11T13:11:24.197+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=I1QAVImlPj2S81gZFETWmA%3D%3D",
       "detectado_por": [
         "palabra «deport»"
       ]
     },
     {
-      "expediente": "MM/2026/203",
-      "titulo": "Servicio de E-Learning mediante una plataforma de campus virtual.",
-      "resumen": "Id licitación: MM/2026/203; Órgano de Contratación: Dirección General de Mutua Montañesa; Importe: 19800 EUR; Estado: PUB",
-      "organo": "Dirección General de Mutua Montañesa",
+      "expediente": "2314/2026",
+      "titulo": "Servei d'organització, coordinació i desenvolupament dels programes esportius municipals específics: Escola municipal de tennis, Escola municipals de natació, Activitat municipal de taitxí i Escola municipal d'atletisme i esquena sana",
+      "resumen": "Id licitación: 2314/2026; Órgano de Contratación: Junta de Gobierno Local de l'Ajuntament de Pedreguer; Importe: 162600 EUR; Estado: PUB",
+      "organo": "Junta de Gobierno Local de l'Ajuntament de Pedreguer",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Servicios",
       "tipo_codigo": "2",
-      "presupuesto_sin_iva": "19800",
-      "valor_estimado": "43560",
+      "presupuesto_sin_iva": "162600",
+      "valor_estimado": "162600",
       "cpv": [
-        "80511000"
+        "92600000"
       ],
-      "lugar": "Cantabria",
+      "lugar": "Alicante/Alacant",
       "procedimiento_codigo": "9",
-      "fecha_limite": "2026-12-28 12:00:00",
-      "actualizado": "2026-12-09T12:41:52.236+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7LnjafDe8tNVkTabT%2FRM8A%3D%3D",
+      "fecha_limite": "2026-12-28 14:00:00",
+      "actualizado": "2026-12-11T06:48:13.503+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FuuNiCWbQoXL1rX3q%2FMAPA%3D%3D",
       "detectado_por": [
-        "palabra «campus»"
+        "CPV 92600000",
+        "palabra «esport»",
+        "palabra «atletis»",
+        "palabra «natacio»"
+      ]
+    },
+    {
+      "expediente": "PAT 14713/2026",
+      "titulo": "Adjudicación, en régimen de concurrencia, de una autorización demanial para la ocupación privativa de dominio público mediante la instalación y explotación de una gastroneta (food truck) con terraza en el Complejo Deportivo Ciudad de la Raqueta, sito en la calle Victoria Kent nº 7 de Guadalajara.",
+      "resumen": "Id licitación: PAT 14713/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Guadalajara; Importe: 348 EUR; Estado: PUB",
+      "organo": "Junta de Gobierno del Ayuntamiento de Guadalajara",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Patrimonial",
+      "tipo_codigo": "50",
+      "presupuesto_sin_iva": "348",
+      "valor_estimado": "1392",
+      "cpv": [
+        "55300000",
+        "55330000",
+        "55410000"
+      ],
+      "lugar": "Guadalajara",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2026-12-28 23:59:00",
+      "actualizado": "2026-12-11T12:06:01.985+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6E5umaD8veZ%2FP7lJ7Fu0SA%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
       ]
     },
     {
@@ -362,47 +271,149 @@
       ]
     },
     {
-      "expediente": "2026/043802",
-      "titulo": "23-ICLM-2026 servicios de realización de un programa para la promoción del ocio, cultura y deporte en las zonas rurales de Castilla-La Mancha",
-      "resumen": "Id licitación: 2026/043802; Órgano de Contratación: Presidencia del Patronato de la Fundación Impulsa Castilla-La Mancha; Importe: 578512.4 EUR; Estado: PUB",
-      "organo": "Presidencia del Patronato de la Fundación Impulsa Castilla-La Mancha",
+      "expediente": "2454/2026",
+      "titulo": "inspección técnica (OCA) de los ascensores de los edificios municipales del Ayuntamiento de Marchamalo",
+      "resumen": "Id licitación: 2454/2026; Órgano de Contratación: Alcaldia del Ayuntamiento de Marchamalo; Importe: 2000 EUR; Estado: PUB",
+      "organo": "Alcaldia del Ayuntamiento de Marchamalo",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Servicios",
       "tipo_codigo": "2",
-      "presupuesto_sin_iva": "578512.4",
-      "valor_estimado": "578512.4",
+      "presupuesto_sin_iva": "2000",
+      "valor_estimado": "2000",
       "cpv": [
-        "92000000"
+        "42416100",
+        "50750000",
+        "71631100"
       ],
-      "lugar": "Castilla-LaMancha",
+      "lugar": "Guadalajara",
+      "procedimiento_codigo": "14",
+      "fecha_limite": "2026-12-29 23:50:00",
+      "actualizado": "2026-12-11T11:40:38.117+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YPto0v9EQiWP66GS%2BONYvQ%3D%3D",
+      "detectado_por": [
+        "palabra «marcha»"
+      ]
+    },
+    {
+      "expediente": "CON2026100",
+      "titulo": "Servicio de monitores de natación y aquagym en la piscinas municipales del Ayuntamiento de León",
+      "resumen": "Id licitación: CON2026100; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de León; Importe: 195195.58 EUR; Estado: PUB",
+      "organo": "Junta de Gobierno del Ayuntamiento de León",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "195195.58",
+      "valor_estimado": "195195.58",
+      "cpv": [
+        "92620000"
+      ],
+      "lugar": "León",
       "procedimiento_codigo": "1",
-      "fecha_limite": "2027-01-04 14:00:00",
-      "actualizado": "2026-12-07T09:00:00.000+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qJgfymBT0nc7%2B9FIQYNjeQ%3D%3D",
+      "fecha_limite": "2026-12-30 14:00:00",
+      "actualizado": "2026-12-11T09:53:42.752+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=502swLSxUvkl5NjlNci%2BtA%3D%3D",
+      "detectado_por": [
+        "CPV 92620000",
+        "palabra «natacio»",
+        "palabra «natacion»"
+      ]
+    },
+    {
+      "expediente": "SMDSB 0003/2026",
+      "titulo": "Contrato de arrendamiento sobre cantina del Complejo Municipal de Deportes de la Villa de Santa Brígida",
+      "resumen": "Id licitación: SMDSB 0003/2026; Órgano de Contratación: Consejo de Administración de la Sociedad Municipal de Deportes de Santa Brígida S.L.; Importe: 0 EUR; Estado: PUB",
+      "organo": "Consejo de Administración de la Sociedad Municipal de Deportes de Santa Brígida S.L.",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Patrimonial",
+      "tipo_codigo": "50",
+      "presupuesto_sin_iva": "0",
+      "valor_estimado": "33600",
+      "cpv": [
+        "55510000"
+      ],
+      "lugar": "Gran Canaria",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2026-12-30 23:59:00",
+      "actualizado": "2026-12-11T10:21:38.445+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4%2FcbTG%2BRaSG2gkLQ8TeYKA%3D%3D",
       "detectado_por": [
         "palabra «deport»"
       ]
     },
     {
-      "expediente": "197/2025-6",
-      "titulo": "Concesión demanial para explotación privativa del Albergue Turístico para deportistas de montaña \"Alto Tajo\"",
-      "resumen": "Id licitación: 197/2025-6; Órgano de Contratación: Alcaldía del Ayuntamiento de Peñalén; Importe: 34560 EUR; Estado: PUB",
-      "organo": "Alcaldía del Ayuntamiento de Peñalén",
+      "expediente": "CON/2025/95",
+      "titulo": "Concesión del servicio de la piscina municipal cubierta y climatizada de Llanes, con ejecución de obras accesorias.",
+      "resumen": "Id licitación: CON/2025/95; Órgano de Contratación: Pleno del Ayuntamiento de Llanes ; Importe: 800000 EUR; Estado: PUB",
+      "organo": "Pleno del Ayuntamiento de Llanes",
       "estado_codigo": "PUB",
       "estado": "En plazo",
-      "tipo": "Patrimonial",
-      "tipo_codigo": "50",
-      "presupuesto_sin_iva": "34560",
-      "valor_estimado": "34560",
+      "tipo": "Concesión de servicios",
+      "tipo_codigo": "22",
+      "presupuesto_sin_iva": "800000",
+      "valor_estimado": "2771062.65",
       "cpv": [
-        "70100000"
+        "45212212",
+        "92600000",
+        "92610000",
+        "92620000"
       ],
-      "lugar": "Guadalajara",
+      "lugar": "Asturias",
       "procedimiento_codigo": "1",
-      "fecha_limite": "2027-01-08 23:59:00",
-      "actualizado": "2026-12-09T17:02:20.039+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PGdXZae399GLAncw3qdZkA%3D%3D",
+      "fecha_limite": "2027-01-07 23:59:00",
+      "actualizado": "2026-12-11T13:38:26.721+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=igpqcWUIT%2BDXOjazN1Dw9Q%3D%3D",
+      "detectado_por": [
+        "CPV 92600000",
+        "CPV 92610000",
+        "CPV 92620000"
+      ]
+    },
+    {
+      "expediente": "2026/107Z",
+      "titulo": "La prestación de los servicios técnicos de sonorización e iluminación necesarios para el desarrollo de los distintos eventos programados por las Concejalías de Festejos, Turismo, Comercio, Cultura, Juventud y Deportes, entre otras, del Ayuntamiento de San Pedro del Pinatar.",
+      "resumen": "Id licitación: 2026/107Z; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de San Pedro del Pinatar; Importe: 146000 EUR; Estado: PUB",
+      "organo": "Junta de Gobierno del Ayuntamiento de San Pedro del Pinatar",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "146000",
+      "valor_estimado": "481800",
+      "cpv": [
+        "51313000",
+        "71318100"
+      ],
+      "lugar": "Murcia",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-11 23:59:00",
+      "actualizado": "2026-12-11T10:43:42.007+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1Pp3qQNcfj47%2B9FIQYNjeQ%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "CC-C-I-0008",
+      "titulo": "Gestión y explotación de una instalación náutico-deportiva con la ocupación de una superficie total de 33.352,60 m2, ubicada en zona de dominio público portuario del puerto de Eivissa, con especial atención al fomento y enseñanza del deporte que sea un referente en responsabilidad social en el sector náutico.",
+      "resumen": "Id licitación: CC-C-I-0008; Órgano de Contratación: Presidencia de la Autoridad Portuaria de Baleares; Importe: 9118673.25 EUR; Estado: PUB",
+      "organo": "Presidencia de la Autoridad Portuaria de Baleares",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "9118673.25",
+      "valor_estimado": "9118673.25",
+      "cpv": [
+        "63721200"
+      ],
+      "lugar": "Illes Balears",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-03-11 23:59:00",
+      "actualizado": "2026-12-13T15:42:00.210+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0Vp82%2Frw6ZcadbH3CysQuQ%3D%3D",
       "detectado_por": [
         "palabra «deport»"
       ]
