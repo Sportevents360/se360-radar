@@ -120,10 +120,20 @@ def descargar(url: str, limite: float) -> bytes:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/atom+xml,*/*"})
             with urllib.request.urlopen(req, timeout=TIMEOUT_S) as r:
-                cuerpo = r.read()
+                partes = []
+                while True:
+                    trozo = r.read(1 << 20)
+                    if not trozo:
+                        break
+                    partes.append(trozo)
+                    if time.monotonic() > limite:
+                        raise TiempoAgotado()
+                cuerpo = b"".join(partes)
             if not cuerpo.lstrip().startswith(b"<?xml") and b"<feed" not in cuerpo[:2000]:
                 raise RuntimeError(f"respuesta que no es ATOM (¿página de bloqueo?) en {url}")
             return cuerpo
+        except TiempoAgotado:
+            raise
         except Exception as exc:  # noqa: BLE001
             ultimo = exc
             print(f"   intento {intento}/{REINTENTOS} fallido: {exc}", flush=True)
@@ -248,9 +258,14 @@ def main():
     informe = {"generado": ahora.isoformat(timespec="seconds"), "desde": desde.date().isoformat(),
                "fuentes": {}, "licitaciones": []}
     todas = {}
+    pendientes = len(FEEDS)
     for nombre, url in FEEDS.items():
+        # reparte el tiempo que queda a partes iguales entre las fuentes que faltan,
+        # para que una fuente lenta no deje sin tiempo a la otra
+        limite_fuente = time.monotonic() + max(0.0, limite - time.monotonic()) / pendientes
+        pendientes -= 1
         try:
-            todas.update(recorrer(nombre, url, desde, a.max_paginas, informe, limite))
+            todas.update(recorrer(nombre, url, desde, a.max_paginas, informe, limite_fuente))
         except Exception as exc: # noqa: BLE001 - se informa y se sigue con la otra fuente
             informe["fuentes"][nombre] = {"estado": f"KO: {exc}"}
             print(f"[{nombre}] KO: {exc}", flush=True)
