@@ -10,6 +10,10 @@ biblioteca estándar de Python 3.9+.
 
 Buenas maneras con el origen: una sola conexión, pausa entre páginas,
 User-Agent que te identifica y tope de páginas. No lo lances más de una vez al día.
+
+v2 (31/12/2026): límite de tiempo global (--limite-min), progreso por página,
+reintentos y guardado del resultado parcial si se agota el tiempo.
+El contacto del User-Agent se lee de la variable de entorno RADAR_CONTACTO.
 """
 from __future__ import annotations
 
@@ -17,6 +21,7 @@ import argparse
 import datetime as dt
 import io
 import json
+import os
 import re
 import sys
 import time
@@ -31,14 +36,17 @@ FEEDS = {
     # Plataformas autonómicas agregadas (Cataluña, Madrid, Andalucía, Euskadi, Galicia...), sin menores
     "agregadas": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom",
 }
-USER_AGENT = "SE360-vigilancia (lectura diaria de datos abiertos con pausa; contacto: info@sportevents360.com)"
-PAUSA_S = 2.0
+USER_AGENT = ("SE360-vigilancia (lectura diaria de datos abiertos con pausa; contacto: "
+              + os.environ.get("RADAR_CONTACTO", "Sportevents360") + ")")
+PAUSA_S = 1.0
+TIMEOUT_S = 60
+REINTENTOS = 3
 ESTADOS = {"PRE": "Anuncio previo", "PUB": "En plazo", "EV": "Pendiente de adjudicación",
            "ADJ": "Adjudicada", "RES": "Resuelta", "ANUL": "Anulada"}
 TIPOS = {"1": "Suministros", "2": "Servicios", "3": "Obras", "21": "Gestión de servicios públicos",
          "22": "Concesión de servicios", "31": "Concesión de obras públicas", "32": "Concesión de obras",
          "40": "Colaboración público-privada", "7": "Administrativo especial", "8": "Privado", "50": "Patrimonial"}
-TIPOS_FUERA = {"1", "3", "31", "32"}  # suministros y obras
+TIPOS_FUERA = {"1", "3", "31", "32"} # suministros y obras
 CPV_DEPORTE = ("926", "7995")
 PALABRAS = [
     "deport", "esport", "carrera", "cursa", "trail", "marato", "maraton", "btt", "bicicleta", "ciclis",
@@ -74,19 +82,18 @@ NEGATIVAS = [
     "seguretat", "transporte", "transport", "catering", "restauracion", "cafeteria", "bar ",
 ]
 
+class TiempoAgotado(Exception):
+    pass
 
 def norm(texto: str) -> str:
     t = unicodedata.normalize("NFKD", texto or "").encode("ascii", "ignore").decode()
     return re.sub(r"\s+", " ", t.lower())
 
-
 def local(tag: str) -> str:
     return tag.rsplit("}", 1)[-1]
 
-
 def hijos(el, nombre):
     return [h for h in el if local(h.tag) == nombre]
-
 
 def primero(el, *ruta):
     """Primer descendiente siguiendo la ruta de nombres locales (ignora namespaces)."""
@@ -100,27 +107,34 @@ def primero(el, *ruta):
         actual = siguiente
     return actual[0]
 
-
 def texto(el, *ruta):
     n = primero(el, *ruta)
     return (n.text or "").strip() if n is not None and n.text else ""
 
-
-def descargar(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/atom+xml,*/*"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        cuerpo = r.read()
-    if not cuerpo.lstrip().startswith(b"<?xml") and b"<feed" not in cuerpo[:2000]:
-        raise RuntimeError(f"respuesta que no es ATOM (¿página de bloqueo?) en {url}")
-    return cuerpo
-
+def descargar(url: str, limite: float) -> bytes:
+    """Descarga con reintentos. `limite` es un instante time.monotonic() tras el cual no se insiste."""
+    ultimo = None
+    for intento in range(1, REINTENTOS + 1):
+        if time.monotonic() > limite:
+            raise TiempoAgotado()
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/atom+xml,*/*"})
+            with urllib.request.urlopen(req, timeout=TIMEOUT_S) as r:
+                cuerpo = r.read()
+            if not cuerpo.lstrip().startswith(b"<?xml") and b"<feed" not in cuerpo[:2000]:
+                raise RuntimeError(f"respuesta que no es ATOM (¿página de bloqueo?) en {url}")
+            return cuerpo
+        except Exception as exc:  # noqa: BLE001
+            ultimo = exc
+            print(f"   intento {intento}/{REINTENTOS} fallido: {exc}", flush=True)
+            time.sleep(5 * intento)
+    raise ultimo  # type: ignore[misc]
 
 def fecha(s: str) -> dt.datetime | None:
     try:
         return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
     except ValueError:
         return None
-
 
 def leer_entrada(e) -> dict:
     cfs = primero(e, "ContractFolderStatus")
@@ -149,7 +163,6 @@ def leer_entrada(e) -> dict:
         "enlace": enlace,
     }
 
-
 def por_que(l: dict) -> list[str]:
     """Motivos por los que la licitación es deportiva; lista vacía = se descarta.
 
@@ -175,64 +188,72 @@ def por_que(l: dict) -> list[str]:
         return []
     return cpv_7995 + palabras
 
-
 def abierta(l: dict, hoy: dt.date) -> bool:
     if l["estado_codigo"] not in ("PUB", "PRE"):
         return False
     f = l["fecha_limite"][:10]
     if re.fullmatch(r"\d{4}-\d{2}-\d{2}", f):
         return dt.date.fromisoformat(f) >= hoy
-    return True  # sin plazo publicado: se deja para revisar
+    return True # sin plazo publicado: se deja para revisar
 
-
-def recorrer(nombre: str, url: str, desde: dt.datetime, max_paginas: int, informe: dict):
+def recorrer(nombre: str, url: str, desde: dt.datetime, max_paginas: int, informe: dict, limite: float):
     vistos, paginas = {}, 0
-    while url and paginas < max_paginas:
-        cuerpo = descargar(url)
-        paginas += 1
-        raiz = ET.parse(io.BytesIO(cuerpo)).getroot()
-        entradas = hijos(raiz, "entry")
-        mas_reciente_vieja = True
-        for e in entradas:
-            l = leer_entrada(e)
-            act = fecha(l["actualizado"])
-            if act and act < desde:
-                continue
-            mas_reciente_vieja = False
-            clave = l["enlace"] or l["expediente"]
-            # el fichero vivo va de lo más nuevo a lo más viejo: la primera versión vista es la última
-            vistos.setdefault(clave, l)
-        siguiente = next((x.get("href") for x in hijos(raiz, "link") if x.get("rel") == "next"), None)
-        if mas_reciente_vieja and entradas:
-            break  # toda la página es anterior a la ventana
-        url = siguiente
-        if url:
-            time.sleep(PAUSA_S)
-    informe["fuentes"][nombre] = {
-        "paginas": paginas,
-        "estado": "OK" if paginas < max_paginas else "PARCIAL (tope de páginas alcanzado)",
-    }
+    estado = None
+    t0 = time.monotonic()
+    try:
+        while url and paginas < max_paginas:
+            if time.monotonic() > limite:
+                raise TiempoAgotado()
+            cuerpo = descargar(url, limite)
+            paginas += 1
+            raiz = ET.parse(io.BytesIO(cuerpo)).getroot()
+            entradas = hijos(raiz, "entry")
+            mas_reciente_vieja = True
+            for e in entradas:
+                l = leer_entrada(e)
+                act = fecha(l["actualizado"])
+                if act and act < desde:
+                    continue
+                mas_reciente_vieja = False
+                clave = l["enlace"] or l["expediente"]
+                # el fichero vivo va de lo más nuevo a lo más viejo: la primera versión vista es la última
+                vistos.setdefault(clave, l)
+            print(f"[{nombre}] página {paginas}: {len(entradas)} entradas, {len(vistos)} acumuladas, "
+                  f"{int(time.monotonic() - t0)} s", flush=True)
+            siguiente = next((x.get("href") for x in hijos(raiz, "link") if x.get("rel") == "next"), None)
+            if mas_reciente_vieja and entradas:
+                break # toda la página es anterior a la ventana
+            url = siguiente
+            if url:
+                time.sleep(PAUSA_S)
+        if url and paginas >= max_paginas:
+            estado = "PARCIAL (tope de páginas alcanzado)"
+    except TiempoAgotado:
+        estado = "PARCIAL (tiempo agotado)"
+    informe["fuentes"][nombre] = {"paginas": paginas, "estado": estado or "OK"}
     return vistos
-
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dias", type=int, default=4)
-    ap.add_argument("--max-paginas", type=int, default=120, help="por fuente; 500 entradas por página")
+    ap.add_argument("--max-paginas", type=int, default=60, help="por fuente; 500 entradas por página")
+    ap.add_argument("--limite-min", type=float, default=30, help="tiempo máximo total de descarga, en minutos")
     ap.add_argument("--salida", default="place_salida")
     ap.add_argument("--incluir-obras-y-suministros", action="store_true")
     a = ap.parse_args()
 
     ahora = dt.datetime.now(dt.timezone.utc)
     desde = ahora - dt.timedelta(days=a.dias)
+    limite = time.monotonic() + a.limite_min * 60
     informe = {"generado": ahora.isoformat(timespec="seconds"), "desde": desde.date().isoformat(),
                "fuentes": {}, "licitaciones": []}
     todas = {}
     for nombre, url in FEEDS.items():
         try:
-            todas.update(recorrer(nombre, url, desde, a.max_paginas, informe))
-        except Exception as exc:  # noqa: BLE001 - se informa y se sigue con la otra fuente
+            todas.update(recorrer(nombre, url, desde, a.max_paginas, informe, limite))
+        except Exception as exc: # noqa: BLE001 - se informa y se sigue con la otra fuente
             informe["fuentes"][nombre] = {"estado": f"KO: {exc}"}
+            print(f"[{nombre}] KO: {exc}", flush=True)
 
     for l in todas.values():
         motivos = por_que(l)
@@ -256,9 +277,8 @@ def main():
     (out / "place_deporte.md").write_text(
         f"# PLACE · deporte · desde {informe['desde']}\n\nGenerado: {informe['generado']} (UTC)\n\nFuentes:\n{fuentes}\n\n" + "\n".join(filas) + "\n",
         encoding="utf-8")
-    print(f"{len(informe['licitaciones'])} candidatas · {informe['fuentes']}")
+    print(f"{len(informe['licitaciones'])} candidatas · {informe['fuentes']}", flush=True)
     return 0 if all(v["estado"] == "OK" for v in informe["fuentes"].values()) else 2
-
 
 if __name__ == "__main__":
     sys.exit(main())
