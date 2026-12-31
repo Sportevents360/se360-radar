@@ -1,106 +1,1023 @@
 {
-  "generado": "2026-12-28T07:11:08+00:00",
-  "desde": "2026-12-24",
+  "generado": "2026-12-31T10:38:38+00:00",
+  "desde": "2026-12-27",
   "fuentes": {
     "perfiles": {
-      "paginas": 3,
+      "paginas": 16,
       "estado": "OK"
     },
     "agregadas": {
-      "paginas": 3,
+      "paginas": 7,
       "estado": "OK"
     }
   },
   "licitaciones": [
     {
-      "expediente": "12-26 PASS Serv Jornada Orientación Académica",
-      "titulo": "Servicio para la organización y celebración de la Jornada de Orientación Académica y Laboral 2027 en Chipiona.",
-      "resumen": "Id licitación: 12-26 PASS Serv Jornada Orientación Académica; Órgano de Contratación: Alcaldía del Ayuntamiento de Chipiona; Importe: 5351.24 EUR; Estado: PUB",
-      "organo": "Alcaldía del Ayuntamiento de Chipiona",
+      "expediente": "26/D-35",
+      "titulo": "Prestación del servicio \"Kirol Zain - Cuidando el Deporte Escolar\"",
+      "resumen": "Id licitación: 26/D-35; Órgano de Contratación: Diputación Foral de Álava-Diputado/a Foral de Cultura y Deporte ; Importe: 40645EUR; Estado: PUB",
+      "organo": "Diputación Foral de Álava-Diputado/a Foral de Cultura y Deporte",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Servicios",
       "tipo_codigo": "2",
-      "presupuesto_sin_iva": "5351.24",
-      "valor_estimado": "21404.96",
+      "presupuesto_sin_iva": "40645",
+      "valor_estimado": "75074",
       "cpv": [
-        "79952000"
+        "92620000"
       ],
-      "lugar": "Cádiz",
-      "procedimiento_codigo": "14",
-      "fecha_limite": "2027-01-12 23:59:00",
-      "actualizado": "2026-12-24T11:14:39.427+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1fSIy2oZsIpSYrkJkLlFdw%3D%3D",
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-04 23:59:00",
+      "actualizado": "2026-12-29T13:11:56.491+01:00",
+      "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso772042/es_doc/index.html",
       "detectado_por": [
-        "CPV 79952000",
-        "palabra «orientacio»"
+        "CPV 92620000",
+        "palabra «deport»"
       ]
     },
     {
-      "expediente": "C-038/2026",
-      "titulo": "Fase 2a del procediment restringit corresponent al contracte de concessió del servei mitjançant gestió indirecta en règim de concessió de servei públic. La gestió inclou La gestió inclou: Complex Esportiu Municipal (CEM)- Explotació de la piscina coberta, sales d'activitats dirigides, sala de fitness i pavelló poliesportiu; Zona Esportiva Municipal (ZEM) El Turó- Explotació del camp de futbol, la pista poliesportiva i la piscina d'estiu.",
-      "resumen": "Id licitación: C-038/2026; Órgano de Contratación: Ajuntament de Polinyà; Importe: 10000.00 EUR; Estado: EN PLAZO",
-      "organo": "Ajuntament de Polinyà",
+      "expediente": "1299/2025",
+      "titulo": "Concesión de servicios para la gestión y explotación del recinto deportivo municipal La Cotá, incluidas las pistas deportivas y el quiosco-bar, situado en el Camino de La Cotá, de La Adrada (Ávila)",
+      "resumen": "Id licitación: 1299/2025; Órgano de Contratación: Alcaldía del Ayuntamiento de La Adrada; Importe: 0 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de La Adrada",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Concesión de servicios",
       "tipo_codigo": "22",
-      "presupuesto_sin_iva": "10000",
-      "valor_estimado": "14319171",
+      "presupuesto_sin_iva": "0",
+      "valor_estimado": "215396.48",
       "cpv": [
+        "55000000",
         "92610000"
       ],
-      "lugar": "no indicado",
-      "procedimiento_codigo": "2",
-      "fecha_limite": "2027-01-22 23:59:00",
-      "actualizado": "2026-12-24T12:02:30.156+01:00",
-      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/76a8e267-69c9-463a-94ac-04cc23af2d7a/300981823",
+      "lugar": "Ávila",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-11 14:00:00",
+      "actualizado": "2026-12-29T15:36:23.534+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VdPvnANNZ3nIGlsa0Wad%2Bw%3D%3D",
       "detectado_por": [
         "CPV 92610000",
-        "palabra «esport»"
+        "palabra «deport»"
       ]
     },
     {
-      "expediente": "2026/C004/000005",
-      "titulo": "Servizo de limpeza de edificios, instalacións municipais e de limpeza e conserxería de centros escolares, culturais e deportivos municipais do Concello da Laracha",
-      "resumen": "Id licitación: 2026/C004/000005; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de A Laracha; Importe: 964140.68 EUR; Estado: PUB",
-      "organo": "Junta de Gobierno Local del Ayuntamiento de A Laracha",
+      "expediente": "2026/044908",
+      "titulo": "Servicios y suministros necesarios para la organización de la competición autonómica de Formación Profesional CLMSKILLS 2027.",
+      "resumen": "Id licitación: 2026/044908; Órgano de Contratación: Secretaría General de la Consejería de Educación, Cultura y Deportes de la Junta de Comunidades de Castilla-La Mancha; Importe: 372561.99 EUR; Estado: PUB",
+      "organo": "Secretaría General de la Consejería de Educación, Cultura y Deportes de la Junta de Comunidades de Castilla-La Mancha",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Servicios",
       "tipo_codigo": "2",
-      "presupuesto_sin_iva": "964140.68",
-      "valor_estimado": "2187883.08",
+      "presupuesto_sin_iva": "372561.99",
+      "valor_estimado": "372561.99",
       "cpv": [
-        "90911200",
-        "98341130"
+        "39294100",
+        "63510000",
+        "63516000",
+        "79952000",
+        "79952100"
       ],
-      "lugar": "A Coruña",
+      "lugar": "CiudadReal",
       "procedimiento_codigo": "1",
-      "fecha_limite": "2027-01-25 19:00:00",
-      "actualizado": "2026-12-24T10:55:01.406+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2QKn%2Bqd23lr9pbnDwlaUlg%3D%3D",
+      "fecha_limite": "2027-01-11 14:00:00",
+      "actualizado": "2026-12-29T14:31:50.935+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=y83X4VqjilDkY6rls5tG9A%3D%3D",
+      "detectado_por": [
+        "CPV 79952000",
+        "CPV 79952100",
+        "palabra «competicio»"
+      ]
+    },
+    {
+      "expediente": "SERV.11/2026",
+      "titulo": "Servicio de actividades de estimulación psico-sensorial en el medio acuático y actividades de deporte multifuncional a personas adultas con discapacidad en el Centro de Adultos La Arboleya, centro perteneciente a la Fundación FASAD, M.P.",
+      "resumen": "Id licitación: SERV.11/2026; Órgano de Contratación: Fundación Asturiana de Atención y Protección a Personas con Discapacidades y o Dependencias (FASAD) M.P.; Importe: 23570 EUR; Estado: PUB",
+      "organo": "Fundación Asturiana de Atención y Protección a Personas con Discapacidades y o Dependencias (FASAD) M.P.",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "23570",
+      "valor_estimado": "57000",
+      "cpv": [
+        "92620000"
+      ],
+      "lugar": "Asturias",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2027-01-12 14:00:00",
+      "actualizado": "2026-12-29T13:15:26.984+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OgZsOhRBobzLIx6q1oPaMg%3D%3D",
+      "detectado_por": [
+        "CPV 92620000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "J260018A",
+      "titulo": "Servicios y suministros necesarios para la promoción del atractivo y la calidad de la formación profesional a través de la competición de Formación Profesional WorldSkills Europe: EuroSkills Düsseldorf 2027.",
+      "resumen": "Id licitación: J260018A; Órgano de Contratación: Junta de Contratación del Ministerio de Educación, Formación Profesional y Deportes; Importe: 278172.99 EUR; Estado: PUB",
+      "organo": "Junta de Contratación del Ministerio de Educación, Formación Profesional y Deportes",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "278172.99",
+      "valor_estimado": "278172.99",
+      "cpv": [
+        "79950000"
+      ],
+      "lugar": "Madrid",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-12 18:00:00",
+      "actualizado": "2026-12-28T08:37:59.792+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IRHMO%2BopRDOExvMJXBMHHQ%3D%3D",
+      "detectado_por": [
+        "CPV 79950000",
+        "palabra «competicio»"
+      ]
+    },
+    {
+      "expediente": "02/26Se",
+      "titulo": "Servicios de organización y seguimiento del Programa Juegos Deportivos Municipales 2026/2027 de las Modalidades Deportivas de Baloncesto, Balonmano, Futbol Sala y Voleibol.",
+      "resumen": "Id licitación: 02/26Se; Órgano de Contratación: Instituto Municipal de Deportes de Córdoba; Importe: 25938 EUR; Estado: PUB",
+      "organo": "Instituto Municipal de Deportes de Córdoba",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "25938",
+      "valor_estimado": "51876",
+      "cpv": [
+        "92600000"
+      ],
+      "lugar": "Córdoba",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2027-01-12 23:59:00",
+      "actualizado": "2026-12-28T13:40:46.681+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UiZt8AsX%2FHO9Hd5zqvq9cg%3D%3D",
+      "detectado_por": [
+        "CPV 92600000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "914967/26",
+      "titulo": "Contracte administratiu de serveis per al desenvolupament de la formació en mobilitat ciclista per a professionals de l’educació viària de l’Àrea Metropolitana de Barcelona, 2ª edició.",
+      "resumen": "Id licitación: 914967/26; Órgano de Contratación: Àrea Metropolitana de Barcelona; Importe: 16500.00 EUR; Estado: EN PLAZO",
+      "organo": "Àrea Metropolitana de Barcelona",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "16500",
+      "valor_estimado": "16500",
+      "cpv": [
+        "79632000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "999",
+      "fecha_limite": "2027-01-13 14:00:00",
+      "actualizado": "2026-12-28T10:01:44.421+01:00",
+      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/3cb34d9e-fe6b-4874-be9e-440a937e791a/300982290",
+      "detectado_por": [
+        "palabra «ciclis»"
+      ]
+    },
+    {
+      "expediente": "SSCC PAS 395/26",
+      "titulo": "Servicio para el diseño, desarrollo y ejecución de acciones formativas en desescalada verbal a través de innovación docente mediante simulación clínica en el ámbito de la salud mental del Servicio de Salud de las Illes Balears",
+      "resumen": "Id licitación: SSCC PAS 395/26; Órgano de Contratación: Servicio de Salud de las Illes Balears; Importe: 76520.26 EUR; Estado: PUB",
+      "organo": "Servicio de Salud de las Illes Balears",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "76520.26",
+      "valor_estimado": "76520.26",
+      "cpv": [
+        "80510000"
+      ],
+      "lugar": "Illes Balears",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2027-01-13 19:00:00",
+      "actualizado": "2026-12-28T09:57:06.637+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9%2FjFp5cg6uaIzo3LHNPGcQ%3D%3D",
+      "detectado_por": [
+        "palabra «escalada»"
+      ]
+    },
+    {
+      "expediente": "2026/PA/062",
+      "titulo": "Alquiler de instalaciones deportivas para el desarrollo del programa de competiciones de Juegos Deportivos Municipales",
+      "resumen": "Id licitación: 2026/PA/062; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Pozuelo de Alarcón; Importe: 24300 EUR; Estado: PUB",
+      "organo": "Junta de Gobierno del Ayuntamiento de Pozuelo de Alarcón",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Privado",
+      "tipo_codigo": "8",
+      "presupuesto_sin_iva": "24300",
+      "valor_estimado": "72900",
+      "cpv": [
+        "70310000"
+      ],
+      "lugar": "Madrid",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-13 23:59:00",
+      "actualizado": "2026-12-29T13:38:28.956+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tdai8s4wPv7CfVQHDepjGQ%3D%3D",
+      "detectado_por": [
+        "palabra «deport»",
+        "palabra «competicio»"
+      ]
+    },
+    {
+      "expediente": "4233/2026",
+      "titulo": "Dirección Facultativa y Coordinación en materia de Seguridad y Salud en ejecución de la obra de Pista polideportiva cubierta y vestuarios en calle Perú",
+      "resumen": "Id licitación: 4233/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Tudela de Duero; Importe: 60440 EUR; Estado: PUB",
+      "organo": "Junta de Gobierno del Ayuntamiento de Tudela de Duero",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "60440",
+      "valor_estimado": "60440",
+      "cpv": [
+        "71200000"
+      ],
+      "lugar": "Valladolid",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2027-01-13 23:59:00",
+      "actualizado": "2026-12-29T13:09:59.105+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FXBoCzZwPSyFQ%2FlhRK79lA%3D%3D",
       "detectado_por": [
         "palabra «deport»"
       ]
     },
     {
-      "expediente": "1997/2026",
-      "titulo": "Concesión demanial de la cantina de las instalaciones del Polideportivo Municipal de Pliego",
-      "resumen": "Id licitación: 1997/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Pliego; Importe: 557.99 EUR; Estado: PUB",
-      "organo": "Alcaldía del Ayuntamiento de Pliego",
+      "expediente": "CONTR 08 2026 DA",
+      "titulo": "Servicio de seguimiento, análisis y evaluación del retorno publicitario y de imagen de los patrocinios deportivos de la Fundació per a l Esport Balear",
+      "resumen": "Id licitación: CONTR 08 2026 DA; Órgano de Contratación: Fundació per a l'Esport Balear; Importe: 24000 EUR; Estado: PUB",
+      "organo": "Fundació per a l'Esport Balear",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "24000",
+      "valor_estimado": "48000",
+      "cpv": [
+        "79310000"
+      ],
+      "lugar": "Mallorca",
+      "procedimiento_codigo": "14",
+      "fecha_limite": "2027-01-13 23:59:00",
+      "actualizado": "2026-12-28T17:33:50.414+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eKeAgAebQCd70UvEyYJSGw%3D%3D",
+      "detectado_por": [
+        "palabra «deport»",
+        "palabra «esport»"
+      ]
+    },
+    {
+      "expediente": "11754/2026",
+      "titulo": "Seguro de accidentes del colectivo de usuarios de los servicios deportivos del Ayuntamiento de Moralzarzal.",
+      "resumen": "Id licitación: 11754/2026; Órgano de Contratación: Alcaldia del Ayuntamiento de Moralzarzal; Importe: 14500 EUR; Estado: PUB",
+      "organo": "Alcaldia del Ayuntamiento de Moralzarzal",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "14500",
+      "valor_estimado": "21750",
+      "cpv": [
+        "66512100"
+      ],
+      "lugar": "Madrid",
+      "procedimiento_codigo": "14",
+      "fecha_limite": "2027-01-13 23:59:00",
+      "actualizado": "2026-12-28T13:36:45.827+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xFzJlj5ybK%2FpxJFXpLZ%2B2A%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "1070/2026",
+      "titulo": "Contracte de serveis d'orientació i acompanyament a famílies de l'Alt Urgell",
+      "resumen": "Id licitación: 1070/2026; Órgano de Contratación: Consorci Atenció a les Persones de l'Alt Urgell; Importe: 203916.28 EUR; Estado: EN PLAZO",
+      "organo": "Consorci Atenció a les Persones de l'Alt Urgell",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "203916.28",
+      "valor_estimado": "280384.9",
+      "cpv": [
+        "85312300"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-13 23:59:59",
+      "actualizado": "2026-12-29T16:03:27.465+01:00",
+      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/350cf188-1c7b-4f85-b720-4fe9b5df279c/300984553",
+      "detectado_por": [
+        "palabra «orientacio»"
+      ]
+    },
+    {
+      "expediente": "2026074477",
+      "titulo": "Contratacion del programa deportivo Entre pontes running, bike & trail Outodoor Experience 2027",
+      "resumen": "Id licitación: 2026074477; Órgano de Contratación: Presidencia de la Diputación Provincial de Pontevedra; Importe: 338506.7 EUR; Estado: PUB",
+      "organo": "Presidencia de la Diputación Provincial de Pontevedra",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "338506.7",
+      "valor_estimado": "677013.4",
+      "cpv": [
+        "55520000",
+        "92600000",
+        "92622000"
+      ],
+      "lugar": "Pontevedra",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-14 10:00:00",
+      "actualizado": "2026-12-29T13:24:18.388+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GFWCvGfBqfb5Rey58Yagpg%3D%3D",
+      "detectado_por": [
+        "CPV 92600000",
+        "CPV 92622000",
+        "palabra «deport»",
+        "palabra «trail»"
+      ]
+    },
+    {
+      "expediente": "PSS/2026/0000121285",
+      "titulo": "Contrato de Servicios de asistencias técnicas para la celebración de la convivencia final de los juegos Extremeños del Deporte especial de la Dirección General de Deportes en 2027.",
+      "resumen": "Id licitación: PSS/2026/0000121285; Órgano de Contratación: Consejería de Cultura, Turismo y Deportes; Importe: 174566.09 EUR; Estado: PUB",
+      "organo": "Consejería de Cultura, Turismo y Deportes",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "174566.09",
+      "valor_estimado": "174566.09",
+      "cpv": [
+        "51000000",
+        "51313000",
+        "51314000",
+        "63100000",
+        "71318100",
+        "85141000",
+        "85143000",
+        "98311100"
+      ],
+      "lugar": "Badajoz",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-14 23:59:00",
+      "actualizado": "2026-12-30T18:44:05.876+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=h56MO6yo9amkU02jNGj1Fw%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "2698/2026",
+      "titulo": "Servicio de gestión del deporte escolar de Medina de Pomar",
+      "resumen": "Id licitación: 2698/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Medina de Pomar; Importe: 88362.4 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de Medina de Pomar",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "88362.4",
+      "valor_estimado": "88362.4",
+      "cpv": [
+        "92600000",
+        "92620000"
+      ],
+      "lugar": "Burgos",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2027-01-14 23:59:00",
+      "actualizado": "2026-12-30T18:16:59.146+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VQeWUolZWbEkJPJS%2BPS9vg%3D%3D",
+      "detectado_por": [
+        "CPV 92600000",
+        "CPV 92620000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "12719/2026",
+      "titulo": "Servicio de ambulancias para eventos festivos, sociales, culturales o deportivos organizados o con participación del Excmo. Ayuntamiento de Gáldar",
+      "resumen": "Id licitación: 12719/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Gáldar; Importe: 145328.75 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de Gáldar",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "145328.75",
+      "valor_estimado": "697578",
+      "cpv": [
+        "85143000"
+      ],
+      "lugar": "Gran Canaria",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-14 23:59:00",
+      "actualizado": "2026-12-30T13:42:57.496+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NeifE5b%2FvtNJ8Trn0ZPzLw%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "210/2026",
+      "titulo": "Servicio de desarrollo y ejecución de las escuelas deportivas municipales de Gérgal.",
+      "resumen": "Id licitación: 210/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Gérgal; Importe: 41400 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de Gérgal",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "41400",
+      "valor_estimado": "57600",
+      "cpv": [
+        "92620000"
+      ],
+      "lugar": "Almería",
+      "procedimiento_codigo": "14",
+      "fecha_limite": "2027-01-14 23:59:00",
+      "actualizado": "2026-12-29T13:07:22.818+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JpD8o%2BqUnQiOUi78BmzhOQ%3D%3D",
+      "detectado_por": [
+        "CPV 92620000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "15-7-9.01-0034/2027",
+      "titulo": "Servicios profesionales para el abordaje integral de la obesidad en los jóvenes y adolescentes desde Atención primaria mediante la incorporación de actividad físico-deportiva en el SERIS. Contrato financiado por el Ministerio de Sanidad con los PGE, en el marco estratégico de A. Primaria y Comunitaria.",
+      "resumen": "Expediente: 15-7-9.01-0034/2027; Órgano de contratación: Comunidad de La Rioja; Importe: 60.842,84 eur; Estado: En Plazo",
+      "organo": "Servicio Riojano de Salud",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "60842.84",
+      "valor_estimado": "73011.41",
+      "cpv": [
+        "92600000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2027-01-15 14:00:00",
+      "actualizado": "2026-12-29T11:30:40.829+01:00",
+      "enlace": "https://www.larioja.org/contratacion-publica/es/licitaciones/consulta-expedientes?homepage=?p_colateral%3D15-7-9.01-0034%2F2027%26p_dia_ini%3D29%26p_mes_ini%3D12%26p_ano_ini%3D2026%26p_dia_fin%3D29%26p_mes_fin%3D12%26p_ano_fin%3D2026%26p_todas%3DN",
+      "detectado_por": [
+        "CPV 92600000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "26-153",
+      "titulo": "Servei d’Orientació i Acompanyament a les Famílies (SOAF) de Cornellà de Llobregat",
+      "resumen": "Id licitación: 26-153; Órgano de Contratación: Ajuntament de Cornellà de Llobregat; Importe: 97113.42 EUR; Estado: EN PLAZO",
+      "organo": "Ajuntament de Cornellà de Llobregat",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "999",
+      "tipo_codigo": "999",
+      "presupuesto_sin_iva": "97113.42",
+      "valor_estimado": "194226.84",
+      "cpv": [
+        "85312300"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-15 14:00:59",
+      "actualizado": "2026-12-30T16:08:02.703+01:00",
+      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/3b313a14-8073-48cf-b67f-7d84cc5606ec/300985545",
+      "detectado_por": [
+        "palabra «orientacio»"
+      ]
+    },
+    {
+      "expediente": "5867/2026",
+      "titulo": "prestación de los servicios de coordinación técnica y preparación física del programa Enmoviment",
+      "resumen": "Id licitación: 5867/2026; Órgano de Contratación: Alcaldía del Ayuntamiento del Poble Nou de Benitatxell ; Importe: 14400 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento del Poble Nou de Benitatxell",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "14400",
+      "valor_estimado": "60480",
+      "cpv": [
+        "92600000"
+      ],
+      "lugar": "Alicante/Alacant",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-15 23:59:00",
+      "actualizado": "2026-12-30T15:58:33.462+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9Vy46MtLbcqFQ%2FlhRK79lA%3D%3D",
+      "detectado_por": [
+        "CPV 92600000"
+      ]
+    },
+    {
+      "expediente": "SER/2026/0000142016",
+      "titulo": "El presente contrato de servicios tiene por objeto la coordinacion en materia de seguridad y salud en fase de ejecucion de obradel proyecto denominado proyecto basico y de ejecucion de adecuacion y sustitucion de cubierta del polideportivo del CEOVALLEHERMOSO, T.M. DE VALLEHERMOSO - LA GOMERA.",
+      "resumen": "Id licitación: SER/2026/0000142016; Órgano de Contratación: Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias; Importe: 793.09 EUR; Estado: PUB",
+      "organo": "Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "793.09",
+      "valor_estimado": "793.09",
+      "cpv": [
+        "71317200"
+      ],
+      "lugar": "Canarias",
+      "procedimiento_codigo": "14",
+      "fecha_limite": "2027-01-15 23:59:00",
+      "actualizado": "2026-12-29T17:05:42.179+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=buunCgknOHSHCIsjvJ3rhQ%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "SER/2026/0000142017",
+      "titulo": "El presente contrato de servicios tiene por objeto la direccion de ejecucion de obra DEO del proyecto denominado Proyecto basicoy de ejecucion de adecuacion y sustitucion de cubierta del polideportivo del CEO VALLEHERMOSO, T.M. DE VALLEHERMOSO, LA GOMERA",
+      "resumen": "Id licitación: SER/2026/0000142017; Órgano de Contratación: Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias; Importe: 1321.54 EUR; Estado: PUB",
+      "organo": "Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "1321.54",
+      "valor_estimado": "1321.54",
+      "cpv": [
+        "71000000",
+        "71200000"
+      ],
+      "lugar": "Canarias",
+      "procedimiento_codigo": "14",
+      "fecha_limite": "2027-01-15 23:59:00",
+      "actualizado": "2026-12-29T17:03:27.021+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zPRLvCKDf9KdkQsA7ROvsg%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "SER/2026/0000142018",
+      "titulo": "El presente contrato de servicios tiene por objeto la direccion de obra DO del proyecto denominado Proyecto Basico Y De EjecucionDe Adecuacion Y Sustitucion De Cubierta Del Polideportivo Del CEO VALLEHERMOSO, TM DE VALLEHERMOSO. LA GOMERA",
+      "resumen": "Id licitación: SER/2026/0000142018; Órgano de Contratación: Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias; Importe: 1387.63 EUR; Estado: PUB",
+      "organo": "Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "1387.63",
+      "valor_estimado": "1387.63",
+      "cpv": [
+        "71000000",
+        "71200000"
+      ],
+      "lugar": "Canarias",
+      "procedimiento_codigo": "14",
+      "fecha_limite": "2027-01-15 23:59:00",
+      "actualizado": "2026-12-29T17:00:36.580+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F%2BPjv6X1dLkeC9GJQOEBkQ%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "2026/000951-PeA",
+      "titulo": "Servicios de organización, control y desarrollo de los Circuitos Deportivos Provinciales Acuáticos y sus actividades complementarias 2027.",
+      "resumen": "Id licitación: 2026/000951-PeA; Órgano de Contratación: Presidencia de la Diputación Provincial de Sevilla; Importe: 67822 EUR; Estado: PUB",
+      "organo": "Presidencia de la Diputación Provincial de Sevilla",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "67822",
+      "valor_estimado": "203466",
+      "cpv": [
+        "92620000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-15 23:59:00",
+      "actualizado": "2026-12-28T10:13:11.080+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YTqIfX1UO199PLkba5eRog%3D%3D",
+      "detectado_por": [
+        "CPV 92620000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "4-2026 Segurako kirol kudeaketa",
+      "titulo": "Gestión integral de los servicios del polideportivo, gimnasio y piscina municipal de Segura, incluyendo los servicios de mantenimiento, limpieza y recepción.",
+      "resumen": "Id licitación: 4-2026 Segurako kirol kudeaketa; Órgano de Contratación: Ayuntamiento de Segura-Pleno; Importe: 78512.4EUR; Estado: PUB",
+      "organo": "Ayuntamiento de Segura-Pleno",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "78512.4",
+      "valor_estimado": "95000",
+      "cpv": [
+        "92600000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-17 23:59:00",
+      "actualizado": "2026-12-30T11:11:52.156+01:00",
+      "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso772062/es_doc/index.html",
+      "detectado_por": [
+        "CPV 92600000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "2135/2026",
+      "titulo": "Servei de transport esport blanc. any 2027",
+      "resumen": "Id licitación: 2135/2026; Órgano de Contratación: Consell Comarcal del Pallars Jussà; Importe: 25664.56 EUR; Estado: EN PLAZO",
+      "organo": "Consell Comarcal del Pallars Jussà",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "25664.56",
+      "valor_estimado": "25664.56",
+      "cpv": [
+        "92620000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "999",
+      "fecha_limite": "2027-01-18 08:00:00",
+      "actualizado": "2026-12-30T18:01:40.730+01:00",
+      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/2479038e-391b-4413-bf5b-b5d3da07f92b/300985187",
+      "detectado_por": [
+        "CPV 92620000",
+        "palabra «esport»"
+      ]
+    },
+    {
+      "expediente": "PSS/2026/0000121247",
+      "titulo": "Servicio para la organización del campeonato autonómico de Formación Profesional Extremaduraskills 2027.",
+      "resumen": "Id licitación: PSS/2026/0000121247; Órgano de Contratación: Consejería de Educación, Ciencia y Formación Profesional; Importe: 394000 EUR; Estado: PUB",
+      "organo": "Consejería de Educación, Ciencia y Formación Profesional",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "394000",
+      "valor_estimado": "394000",
+      "cpv": [
+        "60100000",
+        "63510000",
+        "79950000"
+      ],
+      "lugar": "Badajoz",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-18 23:59:00",
+      "actualizado": "2026-12-29T12:28:15.735+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3nkxgURO8xEwYTJJ03sHog%3D%3D",
+      "detectado_por": [
+        "CPV 79950000",
+        "palabra «campeonato»"
+      ]
+    },
+    {
+      "expediente": "DEP13-2026",
+      "titulo": "Servicio para la realización del programa deportivo \"Tenis, temporadas 2027/2028 y 2028/2029\"",
+      "resumen": "Id licitación: DEP13-2026; Órgano de Contratación: Consejo de Administración de Zaragoza Deporte Municipal S.A.U.(Medio Propio); Importe: 410252.88 EUR; Estado: PUB",
+      "organo": "Consejo de Administración de Zaragoza Deporte Municipal S.A.U.(Medio Propio)",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "410252.88",
+      "valor_estimado": "656404.61",
+      "cpv": [
+        "92600000"
+      ],
+      "lugar": "Zaragoza",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-20 13:00:00",
+      "actualizado": "2026-12-30T10:06:43.365+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Kf889GFsEUxrSd8H4b2soA%3D%3D",
+      "detectado_por": [
+        "CPV 92600000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "195/2026",
+      "titulo": "Arrendamiento del gimnasio municipal de Alcolea y de su maquinaria y equipamiento deportivo.",
+      "resumen": "Id licitación: 195/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Alcolea; Importe: 4800 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de Alcolea",
       "estado_codigo": "PUB",
       "estado": "En plazo",
       "tipo": "Patrimonial",
       "tipo_codigo": "50",
-      "presupuesto_sin_iva": "557.99",
-      "valor_estimado": "557.99",
-      "cpv": [],
-      "lugar": "Región de Murcia",
+      "presupuesto_sin_iva": "4800",
+      "valor_estimado": "4800",
+      "cpv": [
+        "70220000"
+      ],
+      "lugar": "Almería",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-22 14:00:00",
+      "actualizado": "2026-12-30T11:53:47.630+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ypAClJkueXU3vLk2DU2Ddg%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "CN-64/2026 EE23482/2026",
+      "titulo": "El objeto del contrato es la prestación del servicio público de salvamento en las playas del término municipal de Alcúdia (playa de Alcúdia, playa de Sant Pere y playa de San Juan), así como la prestación del servicio de accesibilidad, que incluye el servicio de apoyo en el baño y el acompañamiento a las personas usuarias de la playa de Alcúdia.",
+      "resumen": "Id licitación: CN-64/2026 EE23482/2026; Órgano de Contratación: Batlia de l'Ajuntament d'Alcúdia; Importe: 2042216.37 EUR; Estado: PUB",
+      "organo": "Batlia de l'Ajuntament d'Alcúdia",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "2042216.37",
+      "valor_estimado": "3291003.01",
+      "cpv": [
+        "92000000",
+        "92332000",
+        "92600000"
+      ],
+      "lugar": "Mallorca",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-22 14:00:00",
+      "actualizado": "2026-12-29T08:26:32.698+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JpoMATVwaKn%2B3JAijKO%2Bkg%3D%3D",
+      "detectado_por": [
+        "CPV 92600000"
+      ]
+    },
+    {
+      "expediente": "2026/000918-PeAB",
+      "titulo": "Servicios deportivos de organización, control y desarrollo del II Torneo de Pádel y Tenis Día de la Provincia que forma parte de las actividades deportivas provinciales 2027.",
+      "resumen": "Id licitación: 2026/000918-PeAB; Órgano de Contratación: Presidencia de la Diputación Provincial de Sevilla; Importe: 16980.97 EUR; Estado: PUB",
+      "organo": "Presidencia de la Diputación Provincial de Sevilla",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "16980.97",
+      "valor_estimado": "50942.91",
+      "cpv": [
+        "92620000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "14",
+      "fecha_limite": "2027-01-22 23:59:00",
+      "actualizado": "2026-12-30T13:46:51.438+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=djbTFL92%2BcBrhBlEHQFSKA%3D%3D",
+      "detectado_por": [
+        "CPV 92620000",
+        "palabra «deport»",
+        "palabra «torneo»",
+        "palabra «padel»"
+      ]
+    },
+    {
+      "expediente": "P4110500H-2026/000073-PBA",
+      "titulo": "Contrato de concesión de servicios piscina terapéutica",
+      "resumen": "Id licitación: P4110500H-2026/000073-PBA; Órgano de Contratación: Alcaldía del Ayuntamiento de Isla Mayor; Importe: 0 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de Isla Mayor",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Concesión de servicios",
+      "tipo_codigo": "22",
+      "presupuesto_sin_iva": "0",
+      "valor_estimado": "192800",
+      "cpv": [
+        "85142100",
+        "85312500",
+        "92600000",
+        "92610000",
+        "92620000"
+      ],
+      "lugar": "no indicado",
       "procedimiento_codigo": "1",
       "fecha_limite": "2027-01-25 23:59:00",
-      "actualizado": "2026-12-26T09:16:23.984+01:00",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F1pqQkF8%2FvaopEMYCmrbmw%3D%3D",
+      "actualizado": "2026-12-30T09:44:08.452+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TSQOQ3d%2BHw3ECtSnloz%2BZQ%3D%3D",
+      "detectado_por": [
+        "CPV 92600000",
+        "CPV 92610000",
+        "CPV 92620000"
+      ]
+    },
+    {
+      "expediente": "MY26/SPRL/CSE/110",
+      "titulo": "Explotación de una concesión de servicios de clínica de odontología para los miembros de la comunidad universitaria del Campus de Vera de la Universitat Politécnica de Valencia.",
+      "resumen": "Id licitación: MY26/SPRL/CSE/110; Órgano de Contratación: Rectorado de la Universitat Politècnica de València; Importe: 0 EUR; Estado: PUB",
+      "organo": "Rectorado de la Universitat Politècnica de València",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Concesión de servicios",
+      "tipo_codigo": "22",
+      "presupuesto_sin_iva": "0",
+      "valor_estimado": "520000",
+      "cpv": [
+        "85130000",
+        "85131100",
+        "85131110"
+      ],
+      "lugar": "Valencia/València",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-25 23:59:00",
+      "actualizado": "2026-12-28T14:10:50.913+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8DCOgTpVkRc3vLk2DU2Ddg%3D%3D",
+      "detectado_por": [
+        "palabra «campus»"
+      ]
+    },
+    {
+      "expediente": "2026/PA/054",
+      "titulo": "Servicio de auxiliares de apoyo para el desarrollo de actividades y programas deportivos en las distintas instalaciones deportivas municipales",
+      "resumen": "Id licitación: 2026/PA/054; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Pozuelo de Alarcón; Importe: 290692.8 EUR; Estado: PUB",
+      "organo": "Junta de Gobierno del Ayuntamiento de Pozuelo de Alarcón",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "290692.8",
+      "valor_estimado": "872078.4",
+      "cpv": [
+        "98341130"
+      ],
+      "lugar": "Madrid",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-26 23:59:00",
+      "actualizado": "2026-12-29T09:56:17.553+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ptOA1IRIuLPI8aL3PRS10Q%3D%3D",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "25799/2026",
+      "titulo": "Serveis esportius i altres serveis per al funcionament i gestió de les instal·lacions esportives municipals (IEM) del Prat de Llobregat (2 lots)",
+      "resumen": "Id licitación: 25799/2026; Órgano de Contratación: Ajuntament del Prat de Llobregat; Importe: 4803794.02 EUR; Estado: EN PLAZO",
+      "organo": "Ajuntament del Prat de Llobregat",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "999",
+      "tipo_codigo": "999",
+      "presupuesto_sin_iva": "4803794.02",
+      "valor_estimado": "11529105.65",
+      "cpv": [
+        "50000000",
+        "77320000",
+        "79342320",
+        "90910000",
+        "92600000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-26 23:59:00",
+      "actualizado": "2026-12-29T12:07:56.770+01:00",
+      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/3f3ce1d4-6ad2-47ab-9f4e-14f4329c1ba8/300983098",
+      "detectado_por": [
+        "CPV 92600000",
+        "palabra «esport»"
+      ]
+    },
+    {
+      "expediente": "CONTRACTACIO-SERV/2026000085",
+      "titulo": "El objeto del contrato es la prestación del servicio de conserjería de los equipamientos municipales y de las instalaciones deportivas municipales del Ayuntamiento de Castelldefels",
+      "resumen": "Id licitación: CONTRACTACIO-SERV/2026000085; Órgano de Contratación: Ajuntament de Castelldefels; Importe: 1496993.88 EUR; Estado: EN PLAZO",
+      "organo": "Ajuntament de Castelldefels",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "1496993.88",
+      "valor_estimado": "3892184.09",
+      "cpv": [
+        "98341130"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-27 23:59:00",
+      "actualizado": "2026-12-29T06:02:20.647+01:00",
+      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/72165bcd-67f3-4243-a6bc-41a3f4c59460/300983078",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "N774260002",
+      "titulo": "Servicios de las instalaciones deportivas municipales del Ayuntamiento de Barberà del Vallès, de conformidad con las previsiones de la legislación vigente aplicable, que junto con su codificación CPV, figura en el apartado \"codificación CPV\" del cuadro de características annexo (Annex 1). En la licitación y ejecución del contrato regirán, además de la normativa legal aplicable, el pliego de cláusulas administrativas particulares y el pliego de prescripciones técnicas (PPT) (Annex 2).",
+      "resumen": "Id licitación: N774260002; Órgano de Contratación: Ajuntament de Barberà del Vallès; Importe: 4091778.64 EUR; Estado: EN PLAZO",
+      "organo": "Ajuntament de Barberà del Vallès",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "4091778.64",
+      "valor_estimado": "9820268.74",
+      "cpv": [
+        "50000000",
+        "92000000",
+        "98341130",
+        "98390000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-28 23:59:00",
+      "actualizado": "2026-12-30T06:00:43.413+01:00",
+      "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/4424fc8a-52cf-4153-b86c-9c4858797b34/300983541",
+      "detectado_por": [
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "C-432A/007-26 (A/SER-022814/2026)",
+      "titulo": "Acuerdo marco de servicios dirigidos a la organización de eventos de promoción turística del destino Comunidad de Madrid vinculados a la Dirección General de Turismo y Hostelería de la Consejería de Cultura, Turismo y Deporte de la Comunidad de Madrid",
+      "resumen": "Id licitación: C-432A/007-26 (A/SER-022814/2026);Órgano de Contratación: Consejería de Cultura, Turismo y Deporte;Importe: 719880.92 EUR;",
+      "organo": "Consejería de Cultura, Turismo y Deporte",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "359940.46",
+      "valor_estimado": "719880.92",
+      "cpv": [
+        "79952000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-01-29 23:59:00",
+      "actualizado": "2026-12-29T08:11:35.919+01:00",
+      "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicios-dirigidos-organizacion-eventos-promocion-turistica-destino",
+      "detectado_por": [
+        "CPV 79952000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "2829/2026",
+      "titulo": "Servicio de Monitores Deportivos",
+      "resumen": "Id licitación: 2829/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Bustarviejo; Importe: 229157.84 EUR; Estado: PUB",
+      "organo": "Alcaldía del Ayuntamiento de Bustarviejo",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "229157.84",
+      "valor_estimado": "252073.62",
+      "cpv": [
+        "92600000",
+        "92610000",
+        "92620000"
+      ],
+      "lugar": "Madrid",
+      "procedimiento_codigo": "1",
+      "fecha_limite": "2027-02-01 19:00:00",
+      "actualizado": "2026-12-28T10:05:01.201+01:00",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ng%2Bpce7HZIM7%2B9FIQYNjeQ%3D%3D",
+      "detectado_por": [
+        "CPV 92600000",
+        "CPV 92610000",
+        "CPV 92620000",
+        "palabra «deport»"
+      ]
+    },
+    {
+      "expediente": "C-336A/032-26 (A/SER-048828/2026)",
+      "titulo": "Prevención y control de la legionelosis y tratamiento para la desinfección, desinsectación y desratización en las instalaciones deportivas adscritas a la Dirección General de Deportes de la Comunidad De Madrid",
+      "resumen": "Id licitación: C-336A/032-26 (A/SER-048828/2026);Órgano de Contratación: Consejería de Cultura, Turismo y Deporte;Importe: 139014.90 EUR;",
+      "organo": "Consejería de Cultura, Turismo y Deporte",
+      "estado_codigo": "PUB",
+      "estado": "En plazo",
+      "tipo": "Servicios",
+      "tipo_codigo": "2",
+      "presupuesto_sin_iva": "92676.6",
+      "valor_estimado": "139014.9",
+      "cpv": [
+        "90920000"
+      ],
+      "lugar": "no indicado",
+      "procedimiento_codigo": "9",
+      "fecha_limite": "2027-02-03 23:59:00",
+      "actualizado": "2026-12-29T14:41:15.486+01:00",
+      "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/prevencion-control-legionelosis-tratamiento-desinfeccion-desinsectacion-2",
       "detectado_por": [
         "palabra «deport»"
       ]
