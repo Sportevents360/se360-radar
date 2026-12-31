@@ -1,9 +1,9 @@
 # PLACE · deporte · desde 2026-12-27
 
-Generado: 2026-12-31T13:01:20+00:00 (UTC)
+Generado: 2026-12-31T14:56:43+00:00 (UTC)
 
 Fuentes:
-- perfiles: {'paginas': 16, 'estado': 'OK'}
+- perfiles: {'paginas': 15, 'estado': 'PARCIAL (tiempo agotado)'}
 - agregadas: {'paginas': 7, 'estado': 'OK'}
 
 | Límite | Título | Órgano | Lugar | Presupuesto s/IVA | Estado | Detectado por | Enlace |
