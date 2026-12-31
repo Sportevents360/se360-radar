@@ -1,14 +1,16 @@
 name: Radar PLACE
 
 # Lunes y jueves. GitHub a veces se salta o retrasa las ejecuciones programadas,
-# así que hay tres intentos (05:17, 06:47 y 08:07 UTC). Solo descarga el primero
-# que llegue: los siguientes ven que el resultado ya es de hoy y no hacen nada.
+# así que hay cuatro intentos (05:17, 06:47, 08:07 y 11:37 UTC). Solo descarga el primero
+# que llegue con resultado COMPLETO de hoy; los siguientes no hacen nada.
+# Si el resultado de hoy es parcial o fallido, el siguiente intento vuelve a probar.
 # También se puede lanzar a mano: pestaña Actions > Radar PLACE > Run workflow.
 on:
   schedule:
     - cron: "17 5 * * 1,4"
     - cron: "47 6 * * 1,4"
     - cron: "7 8 * * 1,4"
+    - cron: "37 11 * * 1,4"
   workflow_dispatch:
 
 permissions:
@@ -21,27 +23,29 @@ concurrency:
 jobs:
   place:
     runs-on: ubuntu-24.04
-    timeout-minutes: 50
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
-      - name: Comprobar si ya hay resultado de hoy
+      - name: Comprobar si ya hay resultado completo de hoy
         id: hoy
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "Generado: $(date -u +%F)" salida/place_deporte.md 2>/dev/null; then
+          F=salida/place_deporte.md
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "Generado: $(date -u +%F)" "$F" 2>/dev/null && ! grep -qE "PARCIAL|KO" "$F"; then
             echo "ya=si" >> "$GITHUB_OUTPUT"
-            echo "Ya existe un resultado de hoy, no se vuelve a descargar"
+            echo "Ya existe un resultado completo de hoy, no se vuelve a descargar"
           else
             echo "ya=no" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Descargar y filtrar PLACE (ultimos 4 dias)
         if: steps.hoy.outputs.ya == 'no'
+        timeout-minutes: 38
         run: |
-          python3 -u place_deporte.py --dias 4 --salida salida || echo "El script termino con avisos, revisa la linea Fuentes del resultado"
+          python3 -u place_deporte.py --dias 4 --limite-min 30 --salida salida || echo "El script termino con avisos, revisa la linea Fuentes del resultado"
 
       - name: Guardar el resultado en el repositorio
-        if: steps.hoy.outputs.ya == 'no'
+        if: always() && steps.hoy.outputs.ya == 'no'
         run: |
           git config user.name "radar-se360"
           git config user.email "radar-se360@users.noreply.github.com"
